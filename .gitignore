@@ -1,0 +1,35 @@
+# Environment variables and secrets — NEVER commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+env/
+*.egg-info/
+
+# Databases (local runtime data, not source code)
+chroma_db/
+*.db
+*.db-shm
+*.db-wal
+graph_checkpoints.db*
+chat_history.db*
+
+# Audio files (user-generated, shouldn't be in git)
+audio_temp/
+audio_messages/
+
+# Data folder (your personal documents — optional, see note below)
+data/raw/*
+!data/raw/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
